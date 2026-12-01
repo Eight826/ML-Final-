@@ -1,0 +1,22 @@
+{
+  "part": "A",
+  "model": "MLP",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "accuracy": 0.5210344827586207,
+  "macro_f1": 0.5219526095386832,
+  "train_time_s": 9.15957260003779,
+  "infer_time_s": 0.010762699996121228,
+  "n_params": 3676682,
+  "best_params": {
+    "layers": [
+      1024,
+      512
+    ],
+    "act": "ReLU",
+    "opt": "Adam",
+    "epochs": 30,
+    "batch_size": 256,
+    "lr": 0.001
+  }
+}

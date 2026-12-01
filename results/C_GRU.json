@@ -1,0 +1,21 @@
+{
+  "part": "C",
+  "model": "GRU",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "rmse": 3.2859409769414407,
+  "mae": 2.578817367553711,
+  "train_time_s": 2.203929499955848,
+  "infer_time_s": 0.007722800015471876,
+  "n_params": 15425,
+  "best_epoch": 14,
+  "best_params": {
+    "hidden": 64,
+    "layers": 1,
+    "dropout": 0.2,
+    "epochs": 100,
+    "patience": 8,
+    "batch_size": 128,
+    "lr": 0.001
+  }
+}

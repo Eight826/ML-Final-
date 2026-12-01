@@ -1,0 +1,13 @@
+{
+  "part": "A",
+  "model": "Logistic Regression",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "accuracy": 0.39,
+  "macro_f1": 0.3859321192482216,
+  "train_time_s": 46.83631739998236,
+  "infer_time_s": 0.057832300080917776,
+  "best_params": {
+    "logisticregression__C": 0.001
+  }
+}

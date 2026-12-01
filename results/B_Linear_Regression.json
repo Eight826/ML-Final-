@@ -1,0 +1,10 @@
+{
+  "part": "B",
+  "model": "Linear Regression",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "rmse": 0.7327113946373772,
+  "mae": 0.5175220590296855,
+  "train_time_s": 0.013416099944151938,
+  "infer_time_s": 0.00101200002245605
+}
