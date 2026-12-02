@@ -1,0 +1,12 @@
+{
+  "part": "A",
+  "model": "Voting-soft",
+  "hardware": "AMD64 (cpu)",
+  "smoke": false,
+  "accuracy": 0.5793103448275863,
+  "macro_f1": 0.5752023845381734,
+  "train_time_s": 64.50974580000184,
+  "infer_time_s": 0.4314237999933539,
+  "features": "hog",
+  "trained_on": "train+val"
+}

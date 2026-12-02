@@ -1,0 +1,14 @@
+{
+  "part": "A",
+  "model": "Logistic Regression",
+  "hardware": "AMD64 (cpu)",
+  "smoke": false,
+  "accuracy": 0.5153448275862069,
+  "macro_f1": 0.5112934712449032,
+  "train_time_s": 1.2932021999949939,
+  "infer_time_s": 0.010623100002703723,
+  "best_params": {
+    "logisticregression__C": 0.01
+  },
+  "trained_on": "train+val"
+}

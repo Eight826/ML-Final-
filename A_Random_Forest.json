@@ -1,0 +1,34 @@
+{
+  "part": "A",
+  "model": "Random Forest",
+  "hardware": "AMD64 (cpu)",
+  "smoke": false,
+  "accuracy": 0.5275862068965518,
+  "macro_f1": 0.5184187417099942,
+  "train_time_s": 35.45659779999551,
+  "infer_time_s": 0.20421219999843743,
+  "best_params": {
+    "randomforestclassifier__max_depth": null,
+    "randomforestclassifier__max_features": "sqrt",
+    "randomforestclassifier__n_estimators": 500
+  },
+  "search_grid": {
+    "randomforestclassifier__n_estimators": [
+      200,
+      500
+    ],
+    "randomforestclassifier__max_depth": [
+      null,
+      20
+    ],
+    "randomforestclassifier__max_features": [
+      "sqrt",
+      0.1
+    ]
+  },
+  "cv_acc": 0.47959819977198676,
+  "search_time_s": 65.38403180000023,
+  "tune_n": 10000,
+  "features": "hog",
+  "trained_on": "train+val"
+}
