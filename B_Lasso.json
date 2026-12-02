@@ -1,0 +1,15 @@
+{
+  "part": "B",
+  "model": "Lasso",
+  "hardware": "AMD64 (cpu)",
+  "smoke": false,
+  "rmse": 0.727290373632812,
+  "mae": 0.5196501473414488,
+  "train_time_s": 0.2985285000013391,
+  "infer_time_s": 0.0015456000000995118,
+  "best_params": {
+    "alpha": 0.008531678524172805
+  },
+  "val_rmse": 0.6757145366569686,
+  "trained_on": "train+val"
+}

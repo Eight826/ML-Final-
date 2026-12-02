@@ -1,0 +1,16 @@
+{
+  "part": "B",
+  "model": "Regression Tree",
+  "hardware": "AMD64 (cpu)",
+  "smoke": false,
+  "rmse": 0.5787069366173495,
+  "mae": 0.3848174085824293,
+  "train_time_s": 0.06766040000002249,
+  "infer_time_s": 0.0011506000009831041,
+  "best_params": {
+    "max_depth": 14,
+    "min_samples_leaf": 20
+  },
+  "val_rmse": 0.5600998829627325,
+  "trained_on": "train+val"
+}
