@@ -1,0 +1,29 @@
+{
+  "part": "A",
+  "model": "HistGradientBoosting",
+  "hardware": "AMD64 (cpu)",
+  "smoke": false,
+  "accuracy": 0.5786206896551724,
+  "macro_f1": 0.5777331886089286,
+  "train_time_s": 29.58085509999364,
+  "infer_time_s": 0.23859420000371756,
+  "best_params": {
+    "histgradientboostingclassifier__learning_rate": 0.1,
+    "histgradientboostingclassifier__max_iter": 400
+  },
+  "search_grid": {
+    "histgradientboostingclassifier__learning_rate": [
+      0.05,
+      0.1
+    ],
+    "histgradientboostingclassifier__max_iter": [
+      200,
+      400
+    ]
+  },
+  "cv_acc": 0.5216991705169317,
+  "search_time_s": 127.6321201000028,
+  "tune_n": 10000,
+  "features": "hog",
+  "trained_on": "train+val"
+}
