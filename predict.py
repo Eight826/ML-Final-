@@ -106,7 +106,7 @@ def _models_dir():
 
 def save_classical(model, features="pixel"):
     joblib.dump({"model": model, "features": features},
-                os.path.join(_models_dir(), "cifar_classical.joblib"), compress=3)
+                os.path.join(_models_dir(), "cifar_classical.joblib"), compress=("xz", 6))
 
 
 def save_cnn(model, config, mean, std):
@@ -118,7 +118,8 @@ def save_cnn(model, config, mean, std):
 
 
 def save_housing(model):
-    joblib.dump({"model": model}, os.path.join(_models_dir(), "housing.joblib"), compress=3)
+    joblib.dump({"model": model}, os.path.join(_models_dir(), "housing.joblib"),
+                compress=("xz", 6))  # xz：Random Forest 檔案約小 4 成，載入結果與 compress=3 相同
 
 
 def save_climate(models, config, x_mean, x_std, y_mean, y_std, delta):

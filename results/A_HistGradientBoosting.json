@@ -1,0 +1,29 @@
+{
+  "part": "A",
+  "model": "HistGradientBoosting",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "accuracy": 0.5810344827586207,
+  "macro_f1": 0.579994824829751,
+  "train_time_s": 31.962691699998686,
+  "infer_time_s": 0.36837240000022575,
+  "best_params": {
+    "histgradientboostingclassifier__learning_rate": 0.1,
+    "histgradientboostingclassifier__max_iter": 400
+  },
+  "search_grid": {
+    "histgradientboostingclassifier__learning_rate": [
+      0.05,
+      0.1
+    ],
+    "histgradientboostingclassifier__max_iter": [
+      200,
+      400
+    ]
+  },
+  "cv_acc": 0.5216991705169317,
+  "search_time_s": 110.79462670000066,
+  "tune_n": 10000,
+  "features": "hog",
+  "trained_on": "train+val"
+}

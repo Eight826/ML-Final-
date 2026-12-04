@@ -1,0 +1,12 @@
+{
+  "part": "A",
+  "model": "Voting-soft",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "accuracy": 0.5775862068965517,
+  "macro_f1": 0.5744818868027435,
+  "train_time_s": 66.46967450000011,
+  "infer_time_s": 0.41297470000063186,
+  "features": "hog",
+  "trained_on": "train+val"
+}

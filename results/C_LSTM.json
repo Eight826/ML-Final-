@@ -3,10 +3,10 @@
   "model": "LSTM",
   "hardware": "NVIDIA GeForce RTX 3070",
   "smoke": false,
-  "rmse": 3.287792114507883,
-  "mae": 2.573895215988159,
-  "train_time_s": 1.9114422000711784,
-  "infer_time_s": 0.007489299983717501,
+  "rmse": 3.2986566872822274,
+  "mae": 2.595741033554077,
+  "train_time_s": 1.8969862000012654,
+  "infer_time_s": 0.007406200002151309,
   "n_params": 20545,
   "best_epoch": 10,
   "best_params": {
@@ -17,5 +17,6 @@
     "patience": 8,
     "batch_size": 128,
     "lr": 0.001
-  }
+  },
+  "trained_on": "train+val"
 }

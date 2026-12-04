@@ -1,0 +1,34 @@
+{
+  "part": "A",
+  "model": "Random Forest",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "accuracy": 0.5270689655172414,
+  "macro_f1": 0.5178764517697227,
+  "train_time_s": 32.245513899997604,
+  "infer_time_s": 0.1798464999992575,
+  "best_params": {
+    "randomforestclassifier__max_depth": null,
+    "randomforestclassifier__max_features": "sqrt",
+    "randomforestclassifier__n_estimators": 500
+  },
+  "search_grid": {
+    "randomforestclassifier__n_estimators": [
+      200,
+      500
+    ],
+    "randomforestclassifier__max_depth": [
+      null,
+      20
+    ],
+    "randomforestclassifier__max_features": [
+      "sqrt",
+      0.1
+    ]
+  },
+  "cv_acc": 0.4797981597799852,
+  "search_time_s": 60.135882700000366,
+  "tune_n": 10000,
+  "features": "hog",
+  "trained_on": "train+val"
+}

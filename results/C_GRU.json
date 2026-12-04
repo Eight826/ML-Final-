@@ -3,10 +3,10 @@
   "model": "GRU",
   "hardware": "NVIDIA GeForce RTX 3070",
   "smoke": false,
-  "rmse": 3.2859409769414407,
-  "mae": 2.578817367553711,
-  "train_time_s": 2.203929499955848,
-  "infer_time_s": 0.007722800015471876,
+  "rmse": 3.2849004874986023,
+  "mae": 2.5695292949676514,
+  "train_time_s": 2.391109800002596,
+  "infer_time_s": 0.00713990000076592,
   "n_params": 15425,
   "best_epoch": 14,
   "best_params": {
@@ -17,5 +17,6 @@
     "patience": 8,
     "batch_size": 128,
     "lr": 0.001
-  }
+  },
+  "trained_on": "train+val"
 }

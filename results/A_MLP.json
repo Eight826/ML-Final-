@@ -3,10 +3,11 @@
   "model": "MLP",
   "hardware": "NVIDIA GeForce RTX 3070",
   "smoke": false,
-  "accuracy": 0.5210344827586207,
-  "macro_f1": 0.5219526095386832,
-  "train_time_s": 9.15957260003779,
-  "infer_time_s": 0.010762699996121228,
+  "accuracy": 0.528448275862069,
+  "macro_f1": 0.5284090568160396,
+  "train_time_s": 8.903108900001826,
+  "infer_time_s": 0.008913500001654029,
+  "trained_on": "train+val",
   "n_params": 3676682,
   "best_params": {
     "layers": [

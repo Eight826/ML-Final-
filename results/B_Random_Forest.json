@@ -1,0 +1,17 @@
+{
+  "part": "B",
+  "model": "Random Forest",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "rmse": 0.5027896062879075,
+  "mae": 0.32791122775393455,
+  "train_time_s": 1.3763155999986338,
+  "infer_time_s": 0.07074110000030487,
+  "best_params": {
+    "max_features": 0.5,
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+  },
+  "val_rmse": 0.4659036732793544,
+  "trained_on": "train+val"
+}

@@ -1,0 +1,33 @@
+{
+  "part": "A",
+  "model": "KNN",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "accuracy": 0.5186206896551724,
+  "macro_f1": 0.5007239469125992,
+  "train_time_s": 0.6640417000016896,
+  "infer_time_s": 0.6269389999979467,
+  "best_params": {
+    "kneighborsclassifier__n_neighbors": 15,
+    "kneighborsclassifier__weights": "distance"
+  },
+  "search_grid": {
+    "kneighborsclassifier__n_neighbors": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      15
+    ],
+    "kneighborsclassifier__weights": [
+      "uniform",
+      "distance"
+    ]
+  },
+  "cv_acc": 0.46249882936703984,
+  "search_time_s": 2.444141400002991,
+  "tune_n": 10000,
+  "features": "hog",
+  "trained_on": "train+val"
+}

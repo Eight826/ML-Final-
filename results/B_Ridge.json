@@ -1,0 +1,15 @@
+{
+  "part": "B",
+  "model": "Ridge",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "rmse": 0.7283420511398736,
+  "mae": 0.5176771950407226,
+  "train_time_s": 0.004616000001988141,
+  "infer_time_s": 0.0004239999980200082,
+  "best_params": {
+    "alpha": 148.73521072935117
+  },
+  "val_rmse": 0.6773472473545746,
+  "trained_on": "train+val"
+}

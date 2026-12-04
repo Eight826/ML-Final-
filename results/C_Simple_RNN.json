@@ -3,10 +3,10 @@
   "model": "Simple RNN",
   "hardware": "NVIDIA GeForce RTX 3070",
   "smoke": false,
-  "rmse": 3.3140764623740826,
-  "mae": 2.5881729125976562,
-  "train_time_s": 3.5823500000406057,
-  "infer_time_s": 0.010019600042141974,
+  "rmse": 3.3851865406560777,
+  "mae": 2.6630196571350098,
+  "train_time_s": 3.876742299999023,
+  "infer_time_s": 0.013232200002676109,
   "n_params": 5185,
   "best_epoch": 28,
   "best_params": {
@@ -17,5 +17,6 @@
     "patience": 8,
     "batch_size": 128,
     "lr": 0.001
-  }
+  },
+  "trained_on": "train+val"
 }

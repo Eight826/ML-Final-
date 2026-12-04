@@ -3,8 +3,10 @@
   "model": "Linear Regression",
   "hardware": "NVIDIA GeForce RTX 3070",
   "smoke": false,
-  "rmse": 0.7327113946373772,
-  "mae": 0.5175220590296855,
-  "train_time_s": 0.013416099944151938,
-  "infer_time_s": 0.00101200002245605
+  "rmse": 0.7297888853399039,
+  "mae": 0.5166160023334028,
+  "train_time_s": 0.017677499999990687,
+  "infer_time_s": 0.0008355000027222559,
+  "trained_on": "train+val",
+  "val_rmse": 0.6790758473828021
 }

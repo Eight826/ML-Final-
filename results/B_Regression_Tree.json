@@ -1,0 +1,16 @@
+{
+  "part": "B",
+  "model": "Regression Tree",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "rmse": 0.5787069366173495,
+  "mae": 0.3848174085824293,
+  "train_time_s": 0.0673136000004888,
+  "infer_time_s": 0.0010411999974166974,
+  "best_params": {
+    "max_depth": 14,
+    "min_samples_leaf": 20
+  },
+  "val_rmse": 0.5600998829627325,
+  "trained_on": "train+val"
+}

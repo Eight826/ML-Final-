@@ -1,0 +1,15 @@
+{
+  "part": "B",
+  "model": "Lasso",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "rmse": 0.727290373632812,
+  "mae": 0.5196501473414488,
+  "train_time_s": 0.11791359999915585,
+  "infer_time_s": 0.0007340000011026859,
+  "best_params": {
+    "alpha": 0.008531678524172805
+  },
+  "val_rmse": 0.6757145366569685,
+  "trained_on": "train+val"
+}

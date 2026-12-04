@@ -5,8 +5,8 @@
   "smoke": false,
   "accuracy": 0.9291379310344827,
   "macro_f1": 0.9289878542940185,
-  "train_time_s": 273.8629797999747,
-  "infer_time_s": 0.21230060001835227,
+  "train_time_s": 281.77980709999974,
+  "infer_time_s": 0.2143181999999797,
   "n_params": 2198602,
   "best_params": {
     "widths": [
@@ -21,5 +21,6 @@
     "max_lr": 0.1,
     "momentum": 0.9,
     "weight_decay": 0.0005
-  }
+  },
+  "trained_on": "train+val"
 }
