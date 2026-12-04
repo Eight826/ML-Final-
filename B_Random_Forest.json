@@ -1,0 +1,17 @@
+{
+  "part": "B",
+  "model": "Random Forest",
+  "hardware": "AMD64 (cpu)",
+  "smoke": false,
+  "rmse": 0.5027896062879075,
+  "mae": 0.32791122775393455,
+  "train_time_s": 1.3274730000011914,
+  "infer_time_s": 0.08294720000048983,
+  "best_params": {
+    "max_features": 0.5,
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+  },
+  "val_rmse": 0.46590367327935445,
+  "trained_on": "train+val"
+}

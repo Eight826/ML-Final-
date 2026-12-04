@@ -1,0 +1,12 @@
+{
+  "part": "B",
+  "model": "Linear Regression",
+  "hardware": "AMD64 (cpu)",
+  "smoke": false,
+  "rmse": 0.7297888853399039,
+  "mae": 0.5166160023334028,
+  "train_time_s": 0.008017000000108965,
+  "infer_time_s": 0.0013397999991866527,
+  "trained_on": "train+val",
+  "val_rmse": 0.6790758473828021
+}
