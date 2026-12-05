@@ -5,8 +5,8 @@
   "smoke": false,
   "rmse": 3.3851865406560777,
   "mae": 2.6630196571350098,
-  "train_time_s": 3.876742299999023,
-  "infer_time_s": 0.013232200002676109,
+  "train_time_s": 3.6993247999926098,
+  "infer_time_s": 0.010815700006787665,
   "n_params": 5185,
   "best_epoch": 28,
   "best_params": {

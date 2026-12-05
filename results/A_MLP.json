@@ -5,8 +5,8 @@
   "smoke": false,
   "accuracy": 0.528448275862069,
   "macro_f1": 0.5284090568160396,
-  "train_time_s": 8.903108900001826,
-  "infer_time_s": 0.008913500001654029,
+  "train_time_s": 9.900347999995574,
+  "infer_time_s": 0.009926399987307377,
   "trained_on": "train+val",
   "n_params": 3676682,
   "best_params": {

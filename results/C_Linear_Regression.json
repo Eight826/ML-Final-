@@ -5,8 +5,8 @@
   "smoke": false,
   "rmse": 3.5671606529853044,
   "mae": 2.8295555114746094,
-  "train_time_s": 0.49641239999982645,
-  "infer_time_s": 0.025260999998863554,
+  "train_time_s": 0.4136156000022311,
+  "infer_time_s": 0.010918100000708364,
   "n_params": 1009,
   "trained_on": "train+val"
 }

@@ -5,8 +5,8 @@
   "smoke": false,
   "accuracy": 0.6324137931034483,
   "macro_f1": 0.6320490977111219,
-  "train_time_s": 162.42701900000247,
-  "infer_time_s": 20.90908919999856,
+  "train_time_s": 149.54820309999923,
+  "infer_time_s": 20.425357400003122,
   "best_params": {
     "svc__C": 3,
     "svc__gamma": 0.01
@@ -26,7 +26,7 @@
     ]
   },
   "cv_acc": 0.5497989511008688,
-  "search_time_s": 50.73689430000013,
+  "search_time_s": 45.741145000007236,
   "tune_n": 10000,
   "features": "hog",
   "trained_on": "train+val"

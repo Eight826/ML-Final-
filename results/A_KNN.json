@@ -5,8 +5,8 @@
   "smoke": false,
   "accuracy": 0.5186206896551724,
   "macro_f1": 0.5007239469125992,
-  "train_time_s": 0.6640417000016896,
-  "infer_time_s": 0.6269389999979467,
+  "train_time_s": 0.23333119999733754,
+  "infer_time_s": 0.5194393999991007,
   "best_params": {
     "kneighborsclassifier__n_neighbors": 15,
     "kneighborsclassifier__weights": "distance"
@@ -26,7 +26,7 @@
     ]
   },
   "cv_acc": 0.46249882936703984,
-  "search_time_s": 2.444141400002991,
+  "search_time_s": 1.891130299991346,
   "tune_n": 10000,
   "features": "hog",
   "trained_on": "train+val"

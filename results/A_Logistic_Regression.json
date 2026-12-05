@@ -5,8 +5,8 @@
   "smoke": false,
   "accuracy": 0.5155172413793103,
   "macro_f1": 0.511460555622514,
-  "train_time_s": 1.3783536999981152,
-  "infer_time_s": 0.007016900002781767,
+  "train_time_s": 1.2093959000048926,
+  "infer_time_s": 0.008040100001380779,
   "best_params": {
     "logisticregression__C": 0.01
   },

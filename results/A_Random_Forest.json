@@ -5,8 +5,8 @@
   "smoke": false,
   "accuracy": 0.5270689655172414,
   "macro_f1": 0.5178764517697227,
-  "train_time_s": 32.245513899997604,
-  "infer_time_s": 0.1798464999992575,
+  "train_time_s": 30.56717199999548,
+  "infer_time_s": 0.13768890000937972,
   "best_params": {
     "randomforestclassifier__max_depth": null,
     "randomforestclassifier__max_features": "sqrt",
@@ -27,7 +27,7 @@
     ]
   },
   "cv_acc": 0.4797981597799852,
-  "search_time_s": 60.135882700000366,
+  "search_time_s": 57.04816249999567,
   "tune_n": 10000,
   "features": "hog",
   "trained_on": "train+val"

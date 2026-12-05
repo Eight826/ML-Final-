@@ -1,0 +1,79 @@
+{
+  "part": "B",
+  "model": "Random Forest + FE",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "smoke": false,
+  "rmse": 0.4586737090165594,
+  "mae": 0.29333594281115916,
+  "train_time_s": 1.33612640001229,
+  "infer_time_s": 0.06539859999611508,
+  "best_params": {
+    "max_features": 0.33,
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+  },
+  "val_rmse": 0.4207809309187183,
+  "trained_on": "train+val",
+  "features": [
+    "longitude",
+    "latitude",
+    "housing_median_age",
+    "total_rooms",
+    "total_bedrooms",
+    "population",
+    "households",
+    "median_income",
+    "lon_plus_lat",
+    "lon_minus_lat",
+    "rooms_per_household",
+    "bedrooms_per_room",
+    "population_per_household"
+  ],
+  "val_grid": [
+    {
+      "max_features": 0.33,
+      "min_samples_leaf": 1,
+      "val_rmse": 0.4207809309187183
+    },
+    {
+      "max_features": 0.33,
+      "min_samples_leaf": 2,
+      "val_rmse": 0.42109603017611236
+    },
+    {
+      "max_features": 0.33,
+      "min_samples_leaf": 4,
+      "val_rmse": 0.42693280381038307
+    },
+    {
+      "max_features": 0.5,
+      "min_samples_leaf": 1,
+      "val_rmse": 0.42617888084796235
+    },
+    {
+      "max_features": 0.5,
+      "min_samples_leaf": 2,
+      "val_rmse": 0.423260523853507
+    },
+    {
+      "max_features": 0.5,
+      "min_samples_leaf": 4,
+      "val_rmse": 0.43026257557872
+    },
+    {
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "val_rmse": 0.4454900954183162
+    },
+    {
+      "max_features": 1.0,
+      "min_samples_leaf": 2,
+      "val_rmse": 0.44523441764717225
+    },
+    {
+      "max_features": 1.0,
+      "min_samples_leaf": 4,
+      "val_rmse": 0.44779374418646345
+    }
+  ]
+}

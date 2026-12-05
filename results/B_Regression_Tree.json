@@ -5,8 +5,8 @@
   "smoke": false,
   "rmse": 0.5787069366173495,
   "mae": 0.3848174085824293,
-  "train_time_s": 0.0673136000004888,
-  "infer_time_s": 0.0010411999974166974,
+  "train_time_s": 0.06541440000000875,
+  "infer_time_s": 0.0009229999996023253,
   "best_params": {
     "max_depth": 14,
     "min_samples_leaf": 20

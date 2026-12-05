@@ -5,8 +5,8 @@
   "smoke": false,
   "accuracy": 0.5775862068965517,
   "macro_f1": 0.5744818868027435,
-  "train_time_s": 66.46967450000011,
-  "infer_time_s": 0.41297470000063186,
+  "train_time_s": 59.93717479999759,
+  "infer_time_s": 0.398843199989642,
   "features": "hog",
   "trained_on": "train+val"
 }

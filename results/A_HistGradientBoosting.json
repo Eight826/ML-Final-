@@ -5,8 +5,8 @@
   "smoke": false,
   "accuracy": 0.5810344827586207,
   "macro_f1": 0.579994824829751,
-  "train_time_s": 31.962691699998686,
-  "infer_time_s": 0.36837240000022575,
+  "train_time_s": 29.476679300001706,
+  "infer_time_s": 0.2586544999940088,
   "best_params": {
     "histgradientboostingclassifier__learning_rate": 0.1,
     "histgradientboostingclassifier__max_iter": 400
@@ -22,7 +22,7 @@
     ]
   },
   "cv_acc": 0.5216991705169317,
-  "search_time_s": 110.79462670000066,
+  "search_time_s": 99.78053079999518,
   "tune_n": 10000,
   "features": "hog",
   "trained_on": "train+val"

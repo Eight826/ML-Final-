@@ -10,12 +10,13 @@ notebook 透過 `from predict import ...` 使用這裡的模型類別與 save_* 
 models/ 內容：
     cifar_classical.joblib   {"model": sklearn Pipeline, "features": "pixel" 或 "hog"}
     cifar_cnn.pt             {"config", "state_dict", "mean", "std"}
-    housing.joblib           {"model": sklearn Pipeline}
+    housing.joblib           {"model": sklearn Pipeline}（第一步可為 housing_fe() 特徵工程）
     climate.pt               {"config", "state_dicts"(可多個做平均), "x_mean", "x_std", "y_mean", "y_std", "delta"}
     climate.joblib           （只有在 Part C 最佳模型是 Linear Regression 時才用）{"model": Pipeline}
 """
 import argparse
 import os
+import sys
 import traceback
 
 import joblib
@@ -26,6 +27,10 @@ import torch.nn as nn
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL_DIR = os.path.join(HERE, "models")
+
+# housing.joblib 存的 Pipeline 參照 predict.housing_features；直接執行本檔時讓這個名稱指向本檔，
+# 不論從哪個資料夾、用什麼參數執行 python predict.py，都能正確載入模型。
+sys.modules.setdefault("predict", sys.modules[__name__])
 
 
 # ───────────────────────── 模型定義 ─────────────────────────
@@ -95,6 +100,30 @@ def cifar_to_tensor(X, mean, std):
     """(N, 32, 32, 3) uint8 → 標準化後的 (N, 3, 32, 32) float tensor。"""
     x = torch.as_tensor(X).permute(0, 3, 1, 2).float().div(255.0)
     return (x - mean) / std
+
+
+HOUSING_FE_NAMES = ["lon_plus_lat", "lon_minus_lat", "rooms_per_household",
+                    "bedrooms_per_room", "population_per_household"]
+
+
+def housing_features(X):
+    """房價的特徵工程：原始 8 個特徵後面再加 5 個逐列計算的特徵，不需要 fit，不會有資料洩漏。
+    欄位順序：longitude, latitude, housing_median_age, total_rooms, total_bedrooms, population,
+    households, median_income。
+    經度 ± 緯度是旋轉 45° 的座標，讓樹能沿著斜的海岸線切；其餘三個是每戶 / 每間的比值。"""
+    X = np.asarray(X, dtype=np.float64)
+    lon, lat, rooms, bedrooms, pop, hh = X[:, 0], X[:, 1], X[:, 3], X[:, 4], X[:, 5], X[:, 6]
+
+    def ratio(a, b):
+        return np.divide(a, b, out=np.zeros_like(a), where=b > 0)
+
+    return np.column_stack([X, lon + lat, lon - lat, ratio(rooms, hh), ratio(bedrooms, rooms), ratio(pop, hh)])
+
+
+def housing_fe():
+    """放在 sklearn Pipeline 第一步的特徵工程；存進 housing.joblib，predict.py 載入後自動套用。"""
+    from sklearn.preprocessing import FunctionTransformer
+    return FunctionTransformer(housing_features)
 
 
 # ───────────────────────── 存檔（notebook 用） ─────────────────────────
