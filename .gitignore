@@ -3,3 +3,7 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 out/
+
+# submission zip (built by dev_extras/make_zip.py)
+*.zip
+*.zip.tmp

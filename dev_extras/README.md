@@ -4,6 +4,7 @@
 
 | 檔案 | 用途 |
 | --- | --- |
+| `make_zip.py` | 打包交件用的 `ML_Final_4112056015_4112056005.zip`：先檢查內容，再只放交件檔案，最後解壓到乾淨資料夾跑一次 predict.py 與 verify.py。執行：`.\.venv\Scripts\python.exe dev_extras\make_zip.py` |
 | `organize.ps1` | 12/4 整理資料夾用的腳本：產生 requirements.txt、搬移開發工具、刪除舊 notebook，最後在乾淨資料夾跑一次自我檢查 |
 | `make_selfcheck.py` | 從 held-out test 各取 200 筆，做成跟助教隱藏集一樣格式的檔案 |
 | `verify.py` | 檢查 predict.py 輸出的 4 個 CSV 格式，並用真值估算 benchmark 分數 |
